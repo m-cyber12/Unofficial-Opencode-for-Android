@@ -8,6 +8,7 @@ You can report a security problem in the Android app in either of two ways:
   could put users at risk before a fix is out.
 - **Issue:** open an issue on this repository.
 
+
 Include:
 
 - what the problem is and what an attacker could do with it;
